@@ -1,0 +1,8585 @@
+{
+"families": {
+"ts": [
+"TS系",
+"チューブスクリーマーとその仲間"
+],
+"klon": [
+"Klon系",
+"ケンタウルスとクローン"
+],
+"bb": [
+"Bluesbreaker系",
+"マーシャルのBluesbreakerペダル由来"
+],
+"timmy": [
+"Timmy系",
+"ポール・コクランのTimmy由来"
+],
+"dumble": [
+"Dumble系",
+"ダンブルアンプの音を狙うもの"
+],
+"marshall": [
+"Marshall系",
+"マーシャルの音を箱に入れたもの"
+],
+"dplus": [
+"Distortion+系",
+"MXR Distortion+とDOD 250"
+],
+"ds1": [
+"DS-1系",
+"BOSS DS-1とその派生"
+],
+"rat": [
+"RAT系",
+"ProCo RATとその仲間"
+],
+"fz1": [
+"Fuzz-Tone系",
+"最初のファズ Maestro FZ-1由来"
+],
+"tb": [
+"Tone Bender系",
+"英国のトーンベンダー一族"
+],
+"ff": [
+"Fuzz Face系",
+"ファズフェイスとクローン"
+],
+"muff": [
+"Big Muff系",
+"ビッグマフとその仲間"
+],
+"sf": [
+"Super-Fuzz系",
+"新映（Shin-ei）のスーパーファズ"
+],
+"oct": [
+"Octavia系",
+"ロジャー・メイヤーのオクターブファズ"
+],
+"other": [
+"ほか",
+"系統に入れていないもの"
+]
+},
+"pedals": [
+{
+"m": "Maxon",
+"n": "OD880 Overdrive/Soft Distortion",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1977",
+"d": "Maxonが最初に出したエフェクター。",
+"u": [
+"https://www.chicagomusicexchange.com/products/maxon-osd9-overdrive-soft-distortion-pedal-1341691"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808 Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1979",
+"d": "最初のチューブスクリーマー。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+"https://www.sweetwater.com/insync/?p=231357"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD808 Overdrive Pro",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1979",
+"d": "中身はTS808と同じ。国内ではMaxon名義で売られた。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+"https://www.sweetwater.com/insync/?p=231357",
+"https://www.guitarworld.com/features/best-tubescreamer-clones"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS9 Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1981",
+"d": "1981〜85年の「9シリーズ」。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "ST9 Super Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "欧州だけで売られた珍しい版。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS10 Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1986",
+"d": "「パワーシリーズ」の一台。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS5 Soundtank",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1991",
+"d": "樹脂ケースの版。1998年まで。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS9DX Turbo Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1998",
+"d": "音量・歪み・低音を増やした版。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS7 Tone-Lok",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "1999",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808HW",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "2008",
+"d": "808回路を手配線した限定版。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS9B",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "2011",
+"d": "初のベース用チューブスクリーマー。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-9",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "Maxon自身のチューブスクリーマー。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+"https://guitar.com/reviews/effects-pedal/maxon-od808-od-9/"
+],
+"jp": 1
+},
+{
+"m": "JHS Pedals",
+"n": "Bonsai",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "歴代のTSを9種類切り替えられる。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+"https://musicradar.com/news/review-round-up-tube-screamer-pedals"
+],
+"jp": 0
+},
+{
+"m": "EarthQuaker Devices",
+"n": "Plumes",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSスタイルの代表格の一台。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer",
+"https://www.guitarworld.com/features/best-tubescreamer-clones"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "East River Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSスタイルのペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 0
+},
+{
+"m": "Mooer",
+"n": "Green Mile",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSスタイルのペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Green Rhino",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSスタイルのペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Overrated Special",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "Green Rhinoを強化した版。",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Moxie",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSスタイルのペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "Full-Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TS808と同じJRC4558Dを使う。",
+"u": [
+"https://www.sweetwater.com/insync/?p=231357",
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "OCD",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "2004",
+"d": "チューブスクリーマーの家系図に入る、開けた音のドライブ。",
+"u": [
+"https://en.wikipedia.org/wiki/Fulltone",
+"https://www.musicradar.com/how-to/the-fx-files-fulltone-ocd"
+],
+"jp": 0
+},
+{
+"m": "Ibanez",
+"n": "OD-850 Overdrive",
+"t": "od",
+"f": [
+"muff"
+],
+"y": "",
+"d": "回路はBig Muff Piが元。",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "OD-855 Overdrive II",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "TSより前の別ペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Ibanez_Tube_Screamer"
+],
+"jp": 1
+},
+{
+"m": "Klon",
+"n": "Centaur",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "1994",
+"d": "ビル・フィネガンの手作り。2008年まで。",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur",
+"https://www.guitarworld.com/gear/guitar-pedals/12-iconic-stompboxes-that-built-the-boutique-pedal-boom"
+],
+"jp": 0
+},
+{
+"m": "Klon",
+"n": "KTR",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "2014",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Tumnus",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "Klonのクローン。",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Conspiracy Theory",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "Klonのクローン。",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Soul Food",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "Klonのクローン。",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur"
+],
+"jp": 0
+},
+{
+"m": "Behringer",
+"n": "Centaur Overdrive（Zentara）",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "のちにZentaraへ改名。",
+"u": [
+"https://en.wikipedia.org/wiki/Klon_Centaur"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "Bluesbreaker",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "1991",
+"d": "アンプの音を狙ったマーシャル初期のペダル。",
+"u": [
+"https://jhspedals.info/blogs/news/what-is-a-bluesbreaker",
+"https://guitar.com/reviews/effects-pedal/marshall-bluesbreaker-review",
+"https://www.guitarcenter.com/riffs/product-demos/amplifiers--effects/marshall-reissue-pedals-demo-interview"
+],
+"jp": 0
+},
+{
+"m": "Analogman",
+"n": "King of Tone",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "2003",
+"d": "Bluesbreaker回路を元にしたブティックの先駆け。",
+"u": [
+"https://jhspedals.info/blogs/news/what-is-a-bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Analogman",
+"n": "Prince of Tone",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "King of Toneの片側だけの版。",
+"u": [
+"https://delicious-audio.com/best-blues-breaker-style-pedals/"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Morning Glory",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "2008",
+"d": "",
+"u": [
+"https://jhspedals.info/blogs/news/what-is-a-bluesbreaker",
+"https://delicious-audio.com/best-blues-breaker-style-pedals/"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Pantheon",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "2019",
+"d": "",
+"u": [
+"https://jhspedals.info/blogs/news/what-is-a-bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "MXR",
+"n": "Duke of Tone",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "2022",
+"d": "King of Toneの量産版。",
+"u": [
+"https://en.wikipedia.org/wiki/MXR"
+],
+"jp": 0
+},
+{
+"m": "Browne Amplification",
+"n": "Carbon",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "Bluesbreakerスタイルの一台。",
+"u": [
+"https://delicious-audio.com/best-blues-breaker-style-pedals/"
+],
+"jp": 0
+},
+{
+"m": "Paul Cochrane",
+"n": "Timmy",
+"t": "od",
+"f": [
+"timmy"
+],
+"y": "2004",
+"d": "透明系オーバードライブの型を作った。",
+"u": [
+"https://gsus4.com.au/blogs/guides/the-timmy-overdrive-legacy",
+"https://guitarpedalx.com/news/4-of-a-kind---timmy-transparent-overdrive"
+],
+"jp": 0
+},
+{
+"m": "MXR",
+"n": "Timmy",
+"t": "od",
+"f": [
+"timmy"
+],
+"y": "2020",
+"d": "コクラン本人と組んだ量産版。",
+"u": [
+"https://en.wikipedia.org/wiki/MXR",
+"https://gsus4.com.au/blogs/guides/the-timmy-overdrive-legacy"
+],
+"jp": 0
+},
+{
+"m": "Vemuram",
+"n": "Jan Ray",
+"t": "od",
+"f": [
+"timmy"
+],
+"y": "",
+"d": "ブラックフェイスのフェンダーの音を狙う。Timmyに近い回路とされる。",
+"u": [
+"https://www.guitarpedalx.com/news/news/9-of-the-best-compact-vemuram-pedals",
+"https://guitarpedalx.com/news/4-of-a-kind---timmy-transparent-overdrive"
+],
+"jp": 1
+},
+{
+"m": "Walrus Audio",
+"n": "Mayflower",
+"t": "od",
+"f": [
+"timmy"
+],
+"y": "",
+"d": "Timmyを発展させた一台。",
+"u": [
+"https://guitarpedalx.com/news/4-of-a-kind---timmy-transparent-overdrive"
+],
+"jp": 0
+},
+{
+"m": "Menatone",
+"n": "Red Snapper",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1998",
+"d": "透明系オーバードライブの先駆け。",
+"u": [
+"https://guitarpedalx.com/news/4-of-a-kind---timmy-transparent-overdrive",
+"https://www.guitarworld.com/gear/guitar-pedals/12-iconic-stompboxes-that-built-the-boutique-pedal-boom"
+],
+"jp": 0
+},
+{
+"m": "Hermida Audio / Lovepedal",
+"n": "Zendrive",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "ロベン・フォードのダンブルの音が元。",
+"u": [
+"https://www.gearnews.com/best-dumble-style-pedals-8-drive-effects-to-emulate-the-boutique-amp/",
+"https://www.bonedo.de/artikel/audiovergleich-7-dumble-style-pedale-und-ihre-sounds"
+],
+"jp": 0
+},
+{
+"m": "Hermida Audio",
+"n": "Zendrive 2",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "12AX7の真空管を足した版。",
+"u": [
+"https://delicious-audio.com/?p=29290"
+],
+"jp": 0
+},
+{
+"m": "Mad Professor",
+"n": "Simble",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "ダンブル・イン・ア・ボックス。",
+"u": [
+"https://www.premierguitar.com/articles/21287-mad-professor-simble-review",
+"https://www.gearnews.com/best-dumble-style-pedals-8-drive-effects-to-emulate-the-boutique-amp/"
+],
+"jp": 0
+},
+{
+"m": "Mad Professor",
+"n": "Simble MkII",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "ヘッドルームを広げた改良版。",
+"u": [
+"https://www.musicradar.com/guitars/mad-professor-unveils-simble-mkii-new-and-improved-d-style-pedal"
+],
+"jp": 0
+},
+{
+"m": "Mad Professor",
+"n": "Twimble",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "Simbleにブーストを足した版。",
+"u": [
+"https://www.bonedo.de/artikel/audiovergleich-7-dumble-style-pedale-und-ihre-sounds"
+],
+"jp": 0
+},
+{
+"m": "J. Rockett Audio Designs",
+"n": "The Dude",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/audiovergleich-7-dumble-style-pedale-und-ihre-sounds",
+"https://www.gearnews.com/best-dumble-style-pedals-8-drive-effects-to-emulate-the-boutique-amp/"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Euphoria",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/audiovergleich-7-dumble-style-pedale-und-ihre-sounds",
+"https://guitarpedalx.com/news/in-honour-of-howard-alexander-dumbles-legacy---18-of-the-best-dumble-ods-style-compact-overdrive-pedals"
+],
+"jp": 0
+},
+{
+"m": "MXR",
+"n": "Shin-Juku Drive",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/audiovergleich-7-dumble-style-pedale-und-ihre-sounds"
+],
+"jp": 0
+},
+{
+"m": "Weehbo",
+"n": "Dumbledore",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "Overdrive Specialを元にした2チャンネル。",
+"u": [
+"https://www.gearnews.com/best-dumble-style-pedals-8-drive-effects-to-emulate-the-boutique-amp/"
+],
+"jp": 0
+},
+{
+"m": "Demon Pedals",
+"n": "Kondo Shifuku",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.gearnews.com/best-dumble-style-pedals-8-drive-effects-to-emulate-the-boutique-amp/",
+"https://www.guitarpedalx.com/news/gpx-blog/9-of-the-best-compact-dumble-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Menatone",
+"n": "Dumbstruck",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/gpx-blog/9-of-the-best-compact-dumble-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Extra Special",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "歪み多めのダンブル系。",
+"u": [
+"https://guitarpedalx.com/news/in-honour-of-howard-alexander-dumbles-legacy---18-of-the-best-dumble-ods-style-compact-overdrive-pedals"
+],
+"jp": 0
+},
+{
+"m": "DSM & Humboldt",
+"n": "Dumblifier",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "70年代のOverdrive Specialを解析して作った。",
+"u": [
+"https://www.andertons.co.uk/dsm-and-humboldt-dumblifier-overdrive-special/"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "The Guv’nor",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "1988",
+"d": "最初のアンプ・イン・ア・ボックスとされる。1991年まで。",
+"u": [
+"https://reverb.com/blog/inside-marshalls-the-guvnor-with-analog-mike",
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor",
+"https://reverb.com/news/pedals-for-marshall-amp-tones",
+"https://www.guitarcenter.com/riffs/product-demos/amplifiers--effects/marshall-reissue-pedals-demo-interview"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "Guv’nor Plus（GV-2）",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "1998",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "ShredMaster",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "1991",
+"d": "Guv’norの後継シリーズ。",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor",
+"https://www.guitarcenter.com/riffs/product-demos/amplifiers--effects/marshall-reissue-pedals-demo-interview"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "DriveMaster",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "1991",
+"d": "プレキシ系の音。",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor",
+"https://delicious-audio.com/category/guitar/effecttype/overdrive/plexi-distortion/page/2"
+],
+"jp": 0
+},
+{
+"m": "Catalinbread",
+"n": "Dirty Little Secret",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "マーシャル系の代表格。",
+"u": [
+"https://reverb.com/news/pedals-for-marshall-amp-tones",
+"https://reverb.com/news/its-my-amp-in-a-box-the-best-pedals-to-get-classic-fender-marshall-vox-tones-and-more"
+],
+"jp": 0
+},
+{
+"m": "Catalinbread",
+"n": "Dirty Little Secret Deluxe",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://delicious-audio.com/category/guitar/effecttype/overdrive/plexi-distortion/page/2"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Plexi-Drive",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://reverb.com/news/pedals-for-marshall-amp-tones",
+"https://reverb.com/news/its-my-amp-in-a-box-the-best-pedals-to-get-classic-fender-marshall-vox-tones-and-more"
+],
+"jp": 0
+},
+{
+"m": "Xotic",
+"n": "SL Drive",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://reverb.com/news/its-my-amp-in-a-box-the-best-pedals-to-get-classic-fender-marshall-vox-tones-and-more",
+"https://guitarpedalx.com/news/gpx-blog/12-of-the-best-marshall-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Lovepedal",
+"n": "Purple Plexi",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://reverb.com/news/its-my-amp-in-a-box-the-best-pedals-to-get-classic-fender-marshall-vox-tones-and-more"
+],
+"jp": 0
+},
+{
+"m": "ZVEX",
+"n": "Box of Rock",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "JTM45をフルにした音を狙う。",
+"u": [
+"https://delicious-audio.com/category/guitar/effecttype/overdrive/plexi-distortion/page/2",
+"https://www.guitarworld.com/gear/guitar-pedals/zachary-vex-zvex-pedals-interview"
+],
+"jp": 0
+},
+{
+"m": "Friedman",
+"n": "BE-OD",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor",
+"https://guitarpedalx.com/news/gpx-blog/12-of-the-best-marshall-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Friedman",
+"n": "Dirty Shirley",
+"t": "od",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/12-of-the-best-marshall-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Angry Charlie",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor"
+],
+"jp": 0
+},
+{
+"m": "MI Audio",
+"n": "Crunch Box",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/eine-liebeserklaerung-an-den-marshall-guvnor",
+"https://guitarpedalx.com/news/gpx-blog/12-of-the-best-marshall-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Wilson Effects",
+"n": "Sparkling Blue",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "Guv’norの血筋を名乗る一台。",
+"u": [
+"https://reverb.com/news/say-ello-to-the-5-finest-marshall-guvnor-clones"
+],
+"jp": 0
+},
+{
+"m": "MXR",
+"n": "Distortion+",
+"t": "dis",
+"f": [
+"dplus"
+],
+"y": "1974",
+"d": "MXR初期のオリジナル設計。",
+"u": [
+"https://en.wikipedia.org/wiki/MXR"
+],
+"jp": 0
+},
+{
+"m": "DOD",
+"n": "Overdrive Preamp 250",
+"t": "od",
+"f": [
+"dplus"
+],
+"y": "1974頃",
+"d": "Distortion+をわずかに変えた回路。",
+"u": [
+"https://www.guitarworld.com/gear/effects-pedals/dod-overdrive-preamp-250-x-review",
+"https://reverb.com/news/the-legacy-of-the-dod-250-which-250-is-right-for-you"
+],
+"jp": 0
+},
+{
+"m": "DOD",
+"n": "Overdrive Preamp 250-X",
+"t": "od",
+"f": [
+"dplus"
+],
+"y": "",
+"d": "250の10番目の版。",
+"u": [
+"https://www.guitarworld.com/gear/effects-pedals/dod-overdrive-preamp-250-x-review"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Overdrive Preamp",
+"t": "od",
+"f": [
+"dplus"
+],
+"y": "",
+"d": "グレーの250より前の初期版を再現。",
+"u": [
+"https://www.guitarworld.com/news/jhs-pedals-overdrive-preamp"
+],
+"jp": 0
+},
+{
+"m": "VFE",
+"n": "Distortion 3",
+"t": "dis",
+"f": [
+"dplus"
+],
+"y": "",
+"d": "250・Distortion+・Micro Ampをまとめた一台。",
+"u": [
+"https://reverb.com/news/the-legacy-of-the-dod-250-which-250-is-right-for-you"
+],
+"jp": 0
+},
+{
+"m": "BOSS",
+"n": "DS-1 Distortion",
+"t": "dis",
+"f": [
+"ds1"
+],
+"y": "1978",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_DS-1",
+"https://en.wikipedia.org/wiki/Boss_Corporation"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "DS-1-4A",
+"t": "dis",
+"f": [
+"ds1"
+],
+"y": "2017",
+"d": "40周年版。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_DS-1"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "DS-1W",
+"t": "dis",
+"f": [
+"ds1"
+],
+"y": "2023",
+"d": "技クラフト版。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_DS-1"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "DS-2 Turbo Distortion",
+"t": "dis",
+"f": [
+"ds1"
+],
+"y": "1987",
+"d": "DS-1の後継。2つのモード。※1992年とする資料もある",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_DS-1",
+"https://en.wikipedia.org/wiki/Boss_Corporation"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "HM-2 Heavy Metal",
+"t": "dis",
+"f": [
+"ds1",
+"marshall"
+],
+"y": "1983",
+"d": "DS-1が元。マーシャルの音を狙った。スウェディッシュ・デスメタルの音。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_HM-2",
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "HM-2W",
+"t": "dis",
+"f": [
+"ds1",
+"marshall"
+],
+"y": "2020",
+"d": "HM-2の技クラフト版。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_HM-2",
+"https://www.boss.info/uk/products/hm-2w/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "MT-2 Metal Zone",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "1991",
+"d": "HM-2の後を継いだ。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation",
+"https://en.wikipedia.org/wiki/Boss_HM-2"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "HM-3 Hyper Metal",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "",
+"d": "HM-2の後継の一台。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_HM-2"
+],
+"jp": 1
+},
+{
+"m": "ProCo",
+"n": "RAT（Big Box）",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1979",
+"d": "最初の量産RAT。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Juggernaut",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1979",
+"d": "ベース版。2003年に復刻。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "RAT（White Face）",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1984",
+"d": "小型化した版。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "RAT2",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1988",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Turbo RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1989",
+"d": "ダイオードの代わりにLED。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Vintage RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1991",
+"d": "Big Box型の復刻。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Roadkill",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "1996",
+"d": "ギターセンター限定。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Deucetone RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "2002",
+"d": "2チャンネル。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "You Dirty RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "2004",
+"d": "ゲルマニウム・ダイオード。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Lil’ RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "2011",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "FAT RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "2014",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "Mooer",
+"n": "Black Secret",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "手頃なRATスタイル。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "TC Electronic",
+"n": "Magus Pro",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "手頃なRATスタイル。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "PackRat",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "ブティックのRATスタイル。",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Ratsbane",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "1981 Inventions",
+"n": "DRV",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "EarthQuaker Devices",
+"n": "Life Pedal",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Pro_Co_RAT"
+],
+"jp": 0
+},
+{
+"m": "BOSS",
+"n": "DB-5",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "1976",
+"d": "コンパクト以前の大きなペダル。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "OD-1 OverDrive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1977",
+"d": "「オーバードライブ」という言葉を広めた。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation",
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "SD-1 Super OverDrive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1981",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation",
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "OD-2 Turbo OverDrive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1985",
+"d": "1995年まで。",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "BD-2 Blues Driver",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1995",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Boss_Corporation",
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "OD-3 OverDrive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "1997",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "FZ-3 Fuzz",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1997",
+"d": "Hyper Fuzzの後継。",
+"u": [
+"https://www.bonedo.de/?p=936671"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "FZ-5 Fuzz",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "2007",
+"d": "",
+"u": [
+"https://www.bonedo.de/artikel/die-geschichte-der-boss-verzerrer/",
+"https://www.bonedo.de/?p=936671"
+],
+"jp": 1
+},
+{
+"m": "BOSS",
+"n": "TB-2W",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "トーンベンダーを題材にした技クラフト。",
+"u": [
+"https://www.bonedo.de/?p=936671"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "SD-9 Sonic Distortion",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "1980年代前半",
+"d": "",
+"u": [
+"https://www.andertons.co.uk/brands/maxon/maxon-sd-9-sonic-distortion-pedal"
+],
+"jp": 1
+},
+{
+"m": "Xotic",
+"n": "BB Preamp",
+"t": "od",
+"f": [
+"other"
+],
+"y": "2005",
+"d": "",
+"u": [
+"https://musicradar.com/news/xotic-teams-up-with-andy-timmons-for-signature-bb-preamp-pedal",
+"https://reverb.com/news/pedals-for-marshall-amp-tones"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-1 Fuzz-Tone",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1962",
+"d": "最初に市販されたファズ。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone",
+"https://en.wikipedia.org/wiki/Fuzzbox"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-1A",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1965",
+"d": "電池1本の改良版。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-1B",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1968",
+"d": "ロバート・モーグが再設計。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-2",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1960年代末",
+"d": "カナダ製。ごく少数。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-1S Super-Fuzz",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1970年代",
+"d": "見た目も音も別物。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone"
+],
+"jp": 0
+},
+{
+"m": "Maestro",
+"n": "FZ-M Fuzz-Tone",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "2022",
+"d": "回路の片方がFZ-1の音を狙う。",
+"u": [
+"https://en.wikipedia.org/wiki/Maestro_FZ-1_Fuzz-Tone"
+],
+"jp": 0
+},
+{
+"m": "Ace Tone",
+"n": "FM-1 Fuzz Master",
+"t": "fuzz",
+"f": [
+"fz1"
+],
+"y": "1966頃",
+"d": "Maestro FZ-1／1Aが元。ローランド創業者の前身会社。",
+"u": [
+"https://articles.boss.info/?p=24529",
+"https://en.wikipedia.org/wiki/Ace_Tone"
+],
+"jp": 1
+},
+{
+"m": "Rush",
+"n": "Pepbox",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1964",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Fuzzbox"
+],
+"jp": 0
+},
+{
+"m": "Sola Sound",
+"n": "Tone Bender MkI",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "1965",
+"d": "ゲイリー・ハーストの設計。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Sola Sound",
+"n": "Tone Bender MK1.5",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "1966",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Sola Sound",
+"n": "Tone Bender Professional MkII",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "1966頃",
+"d": "MK1.5を2段にした版。1968年初めまで。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Sola Sound",
+"n": "Tone Bender MkIII",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "トーンつまみ付き。主にVox名義。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Sola Sound",
+"n": "Tone Bender MkIV",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "1969",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Vox",
+"n": "Tone Bender",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "1966",
+"d": "MK1.5が元。イタリアのJEN製。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "Supa Fuzz",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MkIIが元。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Rotosound",
+"n": "Fuzz Box",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MK1.5とMkIIの回路。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Rangemaster",
+"n": "Fuzzbug",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Park",
+"n": "Fuzz Sound",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MkIII・MkIVの回路。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Carlsbro",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MkIVの回路。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Burns",
+"n": "Buzzaround",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MkIIIに近い。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "CSL",
+"n": "Super Fuzz",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "MkIVの回路を別ケースに。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Colorsound",
+"n": "Supa Tone Bender",
+"t": "fuzz",
+"f": [
+"tb",
+"muff"
+],
+"y": "",
+"d": "中身はBig Muffが元の4石回路。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Colorsound",
+"n": "Jumbo Tone Bender",
+"t": "fuzz",
+"f": [
+"tb",
+"muff"
+],
+"y": "",
+"d": "Big Muffが元の3石回路。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "D*A*M",
+"n": "Professional MkII 復刻",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "2009",
+"d": "Macari’s向けの復刻。",
+"u": [
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Arbiter",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff",
+"tb"
+],
+"y": "1966",
+"d": "Tone Bender MK1.5の初期型を元にした。",
+"u": [
+"https://en.wikipedia.org/wiki/Fuzz_Face",
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 0
+},
+{
+"m": "Crest Audio",
+"n": "Fuzz Face 復刻",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "1970年代末",
+"d": "1990年までに約2,000台。",
+"u": [
+"https://en.wikipedia.org/wiki/Fuzz_Face"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "1993",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Fuzz_Face"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "2013",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Fuzz_Face"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "JHF1 Jimi Hendrix Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://equipboard.com/posts/best-fuzz-face-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Analogman",
+"n": "Sun Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "ファズフェイス系ブティックの王者と呼ばれる。",
+"u": [
+"https://reverb.com/news/best-boutique-germanium-fuzz-face-clones",
+"https://analogman.com/fuzzface.htm"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "’69",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "ゲルマニウムのファズフェイス系。",
+"u": [
+"https://reverb.com/news/best-boutique-germanium-fuzz-face-clones",
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "’70",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "シリコンの版。",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Smiley",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://equipboard.com/posts/best-fuzz-face-style-pedals"
+],
+"jp": 0
+},
+{
+"m": "Guyatone",
+"n": "Bazz Box",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "Tone Bender MkII風のケースに入ったファズフェイス系。",
+"u": [
+"https://reverb.com/news/land-of-the-rising-fuzz-8-vintage-treasures-from-the-far-east"
+],
+"jp": 1
+},
+{
+"m": "ZVEX",
+"n": "Fuzz Factory",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "1995",
+"d": "中身は改造ファズフェイスに近い。",
+"u": [
+"https://en.wikipedia.org/wiki/Z.Vex_Fuzz_Factory",
+"https://www.guitarworld.com/gear/guitar-pedals/zachary-vex-zvex-pedals-interview"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Muff Fuzz",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1969",
+"d": "Big Muffの前身の2石ファズ。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff",
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff Pi（Triangle）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1969",
+"d": "最初のBig Muff。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff",
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff Pi（Ram’s Head）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1973",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff Pi（Op-Amp）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1970年代末",
+"d": "トランジスタの代わりにオペアンプ。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Sovtek",
+"n": "Big Muff（Civil War）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1992",
+"d": "ロシア製の最初の版。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Sovtek",
+"n": "Big Muff（Green Russian）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1990年代",
+"d": "低音が強い。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Sovtek",
+"n": "Big Muff（Black Russian）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff Pi（NYC）",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2000",
+"d": "米国での製造を再開。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Nano Big Muff",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Metal Muff",
+"t": "dis",
+"f": [
+"muff"
+],
+"y": "",
+"d": "メタル向けの高ゲイン版。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff",
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Little Big Muff",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff",
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Deluxe Big Muff",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Double Muff",
+"t": "fuzz",
+"f": [
+"muff",
+"other"
+],
+"y": "",
+"d": "Muff Fuzzの回路を2つ直列。",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff with Tone Wicker",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Germanium 4 Big Muff Pi",
+"t": "dis",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Triangle Big Muff 復刻",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2018",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Green Russian Big Muff 復刻",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2018",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix",
+"https://reverb.com/news/mean-green-rock-machine-a-glance-at-russian-muff-clones"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Op-Amp Big Muff 復刻",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2018",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Ram’s Head Big Muff 復刻",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2020",
+"d": "",
+"u": [
+"https://en.wikipedia.org/wiki/Electro-Harmonix"
+],
+"jp": 0
+},
+{
+"m": "Electro-Harmonix",
+"n": "Big Muff 2",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "2025",
+"d": "JHSと共同。オペアンプ2つ。",
+"u": [
+"https://en.wikipedia.org/wiki/Big_Muff"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Swollen Pickle",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Muffを設計図にした音作り多めの版。",
+"u": [
+"https://delicious-audio.com/?p=175557",
+"https://www.effectsdatabase.com/model/wayhuge/swollenpickle"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Russian Pickle",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Green Russian仕様のPickle。",
+"u": [
+"https://reverb.com/news/mean-green-rock-machine-a-glance-at-russian-muff-clones"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Tall Font Russian",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Green Russianが元。",
+"u": [
+"https://reverb.com/news/mean-green-rock-machine-a-glance-at-russian-muff-clones",
+"https://www.effectsdatabase.com/model/wayhuge/swollenpickle"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Box of War",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Civil Warが元。",
+"u": [
+"https://www.effectsdatabase.com/model/wayhuge/swollenpickle"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Pickle Pie",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Swollen Pickleを元にした版。",
+"u": [
+"https://www.effectsdatabase.com/model/wrencuff/picklepie"
+],
+"jp": 0
+},
+{
+"m": "Vick Audio",
+"n": "Black Russian",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Black Russianが元。",
+"u": [
+"https://www.effectsdatabase.com/model/wayhuge/swollenpickle"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Muffuletta",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "6つの時代のMuffを切り替え。",
+"u": [
+"https://equipboard.com/posts/best-big-muff-pedals",
+"https://www.guitarpedalx.com/news/gpx-blog/12-of-the-best-big-muff-style-fuzz-pedals"
+],
+"jp": 0
+},
+{
+"m": "EarthQuaker Devices",
+"n": "Hoof",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "ゲルマニウムを混ぜたMuff系。",
+"u": [
+"https://equipboard.com/posts/best-big-muff-pedals",
+"https://www.guitarpedalx.com/news/gpx-blog/12-of-the-best-big-muff-style-fuzz-pedals"
+],
+"jp": 0
+},
+{
+"m": "ThorpyFX",
+"n": "Fallout Cloud",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/gpx-blog/12-of-the-best-big-muff-style-fuzz-pedals"
+],
+"jp": 0
+},
+{
+"m": "DOD",
+"n": "Carcosa",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Muffに着想を得た手頃な一台。",
+"u": [
+"https://equipboard.com/posts/best-big-muff-pedals"
+],
+"jp": 0
+},
+{
+"m": "Ace Tone",
+"n": "FM-3 Fuzz Master",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "1971頃",
+"d": "Big Muff系の回路にブースト付き。",
+"u": [
+"https://reverb.com/news/land-of-the-rising-fuzz-8-vintage-treasures-from-the-far-east",
+"https://en.wikipedia.org/wiki/Ace_Tone"
+],
+"jp": 1
+},
+{
+"m": "Honey",
+"n": "Baby Crying Fuzz FY-6",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "",
+"d": "スーパーファズの最初の形。",
+"u": [
+"https://www.coda-effects.com/2018/07/univox-superfuzz-from-70s-history-post.html"
+],
+"jp": 1
+},
+{
+"m": "Shin-ei",
+"n": "FY-6 Super Fuzz",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "",
+"d": "新映（Shin-ei）名義の版。回路は多くのブランドへ供給された。",
+"u": [
+"https://www.coda-effects.com/2018/07/univox-superfuzz-from-70s-history-post.html",
+"https://en.wikipedia.org/wiki/Univox_Super-Fuzz"
+],
+"jp": 1
+},
+{
+"m": "Univox",
+"n": "Super-Fuzz",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "1968",
+"d": "設計は新映。ピート・タウンゼントが使った。",
+"u": [
+"https://en.wikipedia.org/wiki/Univox_Super-Fuzz",
+"https://vintageguitar.com/22533/univox-uni-fuzz-super-fuzz",
+"https://www.premierguitar.com/articles/1969_Univox_U_250_Uni_Fuzz"
+],
+"jp": 0
+},
+{
+"m": "Univox",
+"n": "U-250 Uni-Fuzz",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "1969",
+"d": "Super-Fuzzの電源コード版。",
+"u": [
+"https://www.premierguitar.com/articles/1969_Univox_U_250_Uni_Fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fredric Effects",
+"n": "Super Unpleasant Companion",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "",
+"d": "FY-6とFY-2を1台に。",
+"u": [
+"https://equipboard.com/items/univox-super-fuzz-pedal"
+],
+"jp": 0
+},
+{
+"m": "Shin-ei",
+"n": "Companion FY-2",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1967",
+"d": "ゲートがかったファズ。",
+"u": [
+"https://vintageguitar.com/22533/univox-uni-fuzz-super-fuzz",
+"https://en.wikipedia.org/wiki/Shin-ei_Companion_FY-2"
+],
+"jp": 1
+},
+{
+"m": "Ace Tone",
+"n": "FM-2 Fuzz Master",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1968頃",
+"d": "オクターブ上が出る日本の名ファズ。",
+"u": [
+"https://reverb.com/news/land-of-the-rising-fuzz-8-vintage-treasures-from-the-far-east",
+"https://en.wikipedia.org/wiki/Ace_Tone"
+],
+"jp": 1
+},
+{
+"m": "Roland",
+"n": "Bee Baa",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "",
+"d": "BOSS以前のローランドのファズ。",
+"u": [
+"https://reverb.com/news/land-of-the-rising-fuzz-8-vintage-treasures-from-the-far-east"
+],
+"jp": 1
+},
+{
+"m": "ZVEX",
+"n": "Octane",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1995",
+"d": "ZVEXの最初の製品。新映のApollo Fuzz Wahが元。",
+"u": [
+"https://musicradar.com/news/tone-makers-zvex-founder-zachary-vex"
+],
+"jp": 0
+},
+{
+"m": "Roger Mayer",
+"n": "Octavia",
+"t": "fuzz",
+"f": [
+"oct"
+],
+"y": "1967",
+"d": "ジミ・ヘンドリックスのためのオクターブファズ。",
+"u": [
+"https://en.wikipedia.org/wiki/Octavia_(effects_pedal)"
+],
+"jp": 0
+},
+{
+"m": "Mosrite",
+"n": "Fuzzrite",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1966",
+"d": "エド・サナーの設計。ガレージ・サイケの定番。",
+"u": [
+"https://fuzzboxes.org/features/fuzzrite",
+"https://mixdownmag.com.au/?p=81820",
+"https://www.effectsdatabase.com/model/mosrite/fuzzrite"
+],
+"jp": 0
+},
+{
+"m": "Sanner",
+"n": "FuzzRite",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1990年代",
+"d": "設計者本人による再生産。",
+"u": [
+"https://www.effectsdatabase.com/model/mosrite/fuzzrite"
+],
+"jp": 0
+},
+{
+"m": "Interfax",
+"n": "HP-1 Harmonic Percolator",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "1970年代前半",
+"d": "ミルウォーキー生まれのカルト的ファズ。",
+"u": [
+"https://reverb.com/news/the-curious-cult-of-the-harmonic-percolator"
+],
+"jp": 0
+},
+{
+"m": "Dallas-Arbiter",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dallas",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "CBS-Arbiter",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "JD-F2 Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-1 Silicon Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-2 Germanium Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-6 Band of Gypsys Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "JHM1 Jimi Hendrix 70th Anniversary Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-3 Jimi Hendrix Mini Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "JH-F3 Band of Gypsys Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "EJ-F1 Eric Johnson Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-5 Eric Johnson Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "MOR50-F1 Moridaira 50th Anniversary Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "JB-F3 Joe Bonamassa Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dunlop",
+"n": "FFM-4 Joe Bonamassa Fuzz Face Mini",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "65Amps",
+"n": "Colour Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Cornell",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Acid Fuzz",
+"n": "NKT275 Acid Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Add+",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Alpha Omega",
+"n": "Gospel Vintage Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Angry Angus",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Anthony Regan",
+"n": "Black Hammer",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Anthony Regan",
+"n": "Copper Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Area 51",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "ArtFX",
+"n": "Solid Havoc",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Audio Squared",
+"n": "Major Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Axis",
+"n": "Face MkII",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Axis",
+"n": "Fuzzy Toy",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Axis Research",
+"n": "Fuzz Faze +",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "AXS Effects",
+"n": "'71",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "Classic Germanium Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "Classic Silicon Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Black Snake",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "BMF Effects",
+"n": "Ge Spot F2",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Boost Switch",
+"n": "Vintage Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Buffalo FX",
+"n": "Fuzz Face Ge",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Buffalo FX",
+"n": "Fuzz Face Si",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Build Your Own Clone",
+"n": "Fuzz Clone",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Byron Amplification",
+"n": "Phat Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Coleman",
+"n": "Astro Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Compulsive Audio",
+"n": "Face-Off Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Cosmic Sound FX",
+"n": "The Fuzz Machine",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Cosmic Sound FX",
+"n": "The Ladyland Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Custom Guitar Innovations",
+"n": "Experience Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "D*A*M",
+"n": "Head Buzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dallas Pedals",
+"n": "'66' Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Danneberg Electronics",
+"n": "Fun Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Daredevil Pedals",
+"n": "Gold Leader",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Deaf Audio",
+"n": "Little Voodoo Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Dice Works",
+"n": "PNP Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "DingoTone",
+"n": "CSF Classic Seventies Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "DingoTone",
+"n": "GHF Germanium Hybrid Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "DingoTone",
+"n": "VFZ Vintage Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "dp Musicworks",
+"n": "ff Fortissimo Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "DreamTone",
+"n": "Fish Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "EarthQuaker Devices",
+"n": "Dream Crusher",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "EarthQuaker Devices",
+"n": "Stealth Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Electric Monkey FX",
+"n": "Evil Eye",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Electronic Orange",
+"n": "Genuine Pig Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Electronic Orange",
+"n": "Moon Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Electronic Orange",
+"n": "Scar Face NKT275",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Elite Tone",
+"n": "Fuzz Monster",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Elite Tone",
+"n": "Fuzz Monster II",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Emanating Fist Electronics",
+"n": "Black Acid",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Emanating Fist Electronics",
+"n": "Black Dust",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Explode-O-Tone",
+"n": "Venus",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "eZone53",
+"n": "1-Knob Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "eZone53",
+"n": "2-Knob Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Finetone-BF",
+"n": "Fuzz-Master",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "'69 MkII",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "'69 Slight Return",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "'70 BC-108C",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fuzzwell Effects",
+"n": "Germanium Maypole",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Fuzzy Pedal",
+"n": "Fuzzy Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Gammatronics",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "General Guitar Gadgets",
+"n": "Fuzz Face Replica",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Ghost Effects",
+"n": "Ghost Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Gimp FX",
+"n": "Filthy Little Pig",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Hartman",
+"n": "Vintage Germanium Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "HomeRecords",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "JAM Pedals",
+"n": "Fuzz Phrase",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "JerroStomp",
+"n": "Fuzz Mace",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Keeley",
+"n": "Fuzzy Pizdets",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "KR Musical Products",
+"n": "Fuzz Child",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Ladipo",
+"n": "Pride and Joy Smooth DeltaJet Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Little Lord Electronics",
+"n": "The Hairy Doughnut",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "MadeByMike",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Mango Amps",
+"n": "Fuzztone",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Manlay Sound",
+"n": "Baby Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Maritime Analog",
+"n": "Fuzz NPN Silicon",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Merlin",
+"n": "Fuzzzel",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Monsterpiece",
+"n": "Fuzz Classic",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Monsterpiece",
+"n": "Fuzz NPN",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Monsterpiece",
+"n": "Fuzz PNP",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Mooer",
+"n": "Blue Faze",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Moollon",
+"n": "Fuzz Fourteen",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Moollon",
+"n": "Fuzz Thirty-Two",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Myrtle Pedals",
+"n": "Big Time Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Noisemaker Effects",
+"n": "Pompeii",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "North Effects",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "North Effects",
+"n": "Russian Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "OIM",
+"n": "Stone Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Old School Effects",
+"n": "Fong Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Oxfuzz",
+"n": "Oxfuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Oxfuzz",
+"n": "Oxfuzz II",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Phoenix Custom Electronics",
+"n": "The Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Pigeon FX",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Plan-9",
+"n": "68 Classic Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Plum Crazy FX",
+"n": "Fuzzy Lady",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Plum Crazy FX",
+"n": "Hambone",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Plum Crazy FX",
+"n": "Polecat",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Private Label FX",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "ProAnalog",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Recovery Effects",
+"n": "Dead Ship Sailing",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Retro FX Pedals",
+"n": "Retro Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Retro-Electro",
+"n": "Fuzzog",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Retro-Electro",
+"n": "Voodoo Soup Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Retroman",
+"n": "Sybil",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sharptone FX",
+"n": "Mojo Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Shibuya",
+"n": "SilverFace BC-109",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Shibuya",
+"n": "SilverFace NKT-275",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "SkinKontrol Pedals",
+"n": "SkinFace AC128",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "SkinKontrol Pedals",
+"n": "SkinFace BC108",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "BC109 Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Skullytone FX",
+"n": "Police Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Small Bear Electronics",
+"n": "The Fur Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "SolidGoldFX",
+"n": "Formula 69",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "SolidGoldFX",
+"n": "If 6 Was 9",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sonic Tone Effects",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sonus Pedals",
+"n": "1966 Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sonus Pedals",
+"n": "1968 Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Erotic FX",
+"n": "Angel Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Hellephant",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Swaptronics",
+"n": "Fuzz Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sweet Sound",
+"n": "Fillmore West Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Sweet Sound",
+"n": "Monterey Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "ThroBak",
+"n": "Fuzz Haze",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Tomkat Pedals",
+"n": "Killer Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "ToneZone Pedals",
+"n": "Fuzz Zone",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Tribute Audio Designs",
+"n": "The Tramp",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "TSW Pedals",
+"n": "The Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "U-Sound",
+"n": "Buzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "U-Sound",
+"n": "Fish Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Velvet Pedals",
+"n": "Face Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Wallace Amplification",
+"n": "Fuzz Ace",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Your Face",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Young Pedals",
+"n": "Stijl Fuzz",
+"t": "fuzz",
+"f": [
+"ff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/byoc/fuzz"
+],
+"jp": 0
+},
+{
+"m": "Maxon",
+"n": "OD-808X Overdrive Extreme",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808 35th Anniversary",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808 40th Anniversary",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808 45th Anniversary",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808HWv2",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS Mini",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS808DX",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "TS9 30th Anniversary",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "OD9 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-9 Pro+",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "VOP-9 Vintage Overdrive Pro",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "ST-9 Super Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "ST-9 Pro+",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "ST-01 Super Tube",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Ibanez",
+"n": "STL Super Tube",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-F1 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-01 The Driver",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-02 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OD-820 Overdrive Pro",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Maxon",
+"n": "OOD-9 Organic Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "ArtFX",
+"n": "Solid Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Atomic",
+"n": "F.A.T. Multi-Scream!",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "AXS Effects",
+"n": "Soul Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "B&B",
+"n": "808 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Behringer",
+"n": "TO800 Vintage Tube Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Behringer",
+"n": "TO100 Tube Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Big Knob Pedals",
+"n": "Tube 808",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "BrickTone",
+"n": "Dr. Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Build Your Own Clone",
+"n": "Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Chicago Stompworks",
+"n": "The Green Thing",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Chucktone Effects",
+"n": "Overdrive 809",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Ciclar",
+"n": "Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Cog Effects",
+"n": "Darklighter",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "ColorTone Fx",
+"n": "OD-909 Overdrive Pro",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Compulsive Audio",
+"n": "Valve Howler",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Donner",
+"n": "Blues Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "dp Musicworks",
+"n": "Custom Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "dp Musicworks",
+"n": "Double Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Dr. Scientist",
+"n": "Woofer Wailer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "DreamTone",
+"n": "808 Clone",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Electronic Orange",
+"n": "Screaming Treen",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Elephant Stomp Boxes",
+"n": "DH-808 K",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Emerald Audio",
+"n": "Good Buzz",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Friday Club",
+"n": "Green Menace",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "Full-Drive 2",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Fulltone",
+"n": "Full-Drive 3",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Fuzzrocious",
+"n": "TS El Oso",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "GeekMacDaddy",
+"n": "The Geek-Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "General Guitar Gadgets",
+"n": "Tube Screamer Replica",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "GoudieFX",
+"n": "808 Standard",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "HomeRecords",
+"n": "Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "HR Legend Effects",
+"n": "Drive Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Hudson Electronics UK",
+"n": "Overdrive 999",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "808",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Kimjawbettas",
+"n": "Sonic",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Ladipo",
+"n": "Pride and Joy Smooth DeltaJet Blues",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Laox",
+"n": "Tube's Creamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 1
+},
+{
+"m": "Leila Vintage Electronics",
+"n": "KoaDrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Lovekraft",
+"n": "Mojo Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "LS Effects",
+"n": "8-Oh-8",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Magnetic Audio",
+"n": "FM800TO Vintage Tube Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Mao",
+"n": "VS-808 Valve Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "MC-FX",
+"n": "Screamin' Tubes",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "MMFX",
+"n": "Tube Killer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "MohoMods",
+"n": "Multi-Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Montreux",
+"n": "Retrovibe Classic Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Myrtle Pedals",
+"n": "TS808 TubeScreamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "MZ Effects",
+"n": "TS-808",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "OceanEFX",
+"n": "Double Trouble",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Officially Licensed Circuits",
+"n": "Mint Condition",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "PedalWorX",
+"n": "SRV-808 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "PedalWorX",
+"n": "Tejas",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Pfeiffer Electronics",
+"n": "T-Scream",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Piod Effects",
+"n": "Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Private Label FX",
+"n": "Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Erotic FX",
+"n": "Amberdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Retro FX Pedals",
+"n": "Retro Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Radger",
+"n": "TB-808 Black",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Retro-Sonic",
+"n": "808 Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Rock's Shop",
+"n": "Tone Wizard Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Rodenberg",
+"n": "GAS-808 Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "RPK",
+"n": "Tube Screamer Overdrive Pro TS-808",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "SBN Pedals",
+"n": "Screamin' Eagle",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Shannon",
+"n": "Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Mean Green Machine",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Swell Sound",
+"n": "Driver 808",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Toe-Jam Pedals",
+"n": "Jalapeño Heat",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "ToneZone Pedals",
+"n": "Crunch Zone",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Tribute Audio Designs",
+"n": "Classy Lady",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "TSW Pedals",
+"n": "Infinite Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "U-Sound",
+"n": "Autumn Blues",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Valeton",
+"n": "COD-1 Tube Engine",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Valve Art Technology",
+"n": "Tube Blaster",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Voodoo Lab",
+"n": "Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Voodoo Lab",
+"n": "Sparkle Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "XTS Custom Pedals",
+"n": "Precision Overdrive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Warm Audio",
+"n": "WA-TS Tube Squealer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Warm Audio",
+"n": "WA-FLF Fluff Drive",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Wattson Classic Electronics",
+"n": "Escape Velocity",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Black Snake",
+"n": "Tube Screamer",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "Cluster Effects",
+"n": "Tsunami-9",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/homerecords/tubescreamer"
+],
+"jp": 0
+},
+{
+"m": "ProCo",
+"n": "Silver Anniversary RAT",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Absolutely Analog",
+"n": "Ratzo",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Alpha Omega",
+"n": "Temptation",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "ARC Effects",
+"n": "Soothsayer",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Big Ear NYC",
+"n": "Woodcutter",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "Classic Distortion",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Blakemore Effects",
+"n": "R.O.U.S.",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Build Your Own Clone",
+"n": "Mighty Mouse",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Chicago Stompworks",
+"n": "Mister Vermin",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "CMATMODS",
+"n": "Black Plague",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "DreamTone",
+"n": "Molly The Cat",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Freakshow Effects",
+"n": "Brown Rabbit",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Freakshow Effects",
+"n": "Magic Rabbit",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Freakshow Effects",
+"n": "Ultra Rabbit",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "General Guitar Gadgets",
+"n": "Rat Replica",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Hartman",
+"n": "LM308 Op-Amp Distortion",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "JAM Pedals",
+"n": "Rattler",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "All American Distortion",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Mars Real Sound",
+"n": "Untamed Rat",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Socrates",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Montgomery Appliances",
+"n": "Longtail",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Moonphase",
+"n": "Moondriver",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "PedalWorX",
+"n": "5 O'Clock Charlie",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Reinhardt",
+"n": "Willard",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Rock's Shop",
+"n": "Tone Wizard Distortion",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "SonicBox",
+"n": "Distortion",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Stigtronics",
+"n": "Rodent",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Skinner Box",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Synthrotek",
+"n": "Ratatak",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Valeton",
+"n": "CDS-1 Darktale",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "VFE Pedals",
+"n": "El Raton",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "VFE Pedals",
+"n": "Alpha Dog",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "VFE Pedals",
+"n": "Red Wolf",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Vick Audio",
+"n": "85 Classic Rat",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "Monte Allums",
+"n": "OD-308 Overdrive",
+"t": "od",
+"f": [
+"rat"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/proco/rat2"
+],
+"jp": 0
+},
+{
+"m": "AnaSounds",
+"n": "Centaur Vintage Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "AnaSounds",
+"n": "Savage",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "ARC Effects",
+"n": "Klone",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Art of 59",
+"n": "Sagittarius",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Big Knob Pedals",
+"n": "Clon Minotaur",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "Silver Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Blacksoil FX",
+"n": "Alpha Centauri Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Boo Instruments",
+"n": "KC",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Build Your Own Clone",
+"n": "Silver Pony",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Clone Bro",
+"n": "Taurus",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "EFX Custom Effects",
+"n": "Kloned Centaur",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Fredric Effects",
+"n": "Golden Eagle",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Fredric Effects",
+"n": "Zombie Klon",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Gimp FX",
+"n": "Bull",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Improvizorca",
+"n": "DG-2",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "J. Rockett Audio Designs",
+"n": "Archer Select",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "J. Rockett Audio Designs",
+"n": "Rockaway Archer",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "J. Rockett Audio Designs",
+"n": "Tour Series Archer",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "J. Rockett Audio Designs",
+"n": "Archer iKon",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "JHS Pedals",
+"n": "Klon Clone",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Master Effects",
+"n": "Happy Trails Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Sacred Cow",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Sericon",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Monsterpiece",
+"n": "Fuzz STUD Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Movall Audio",
+"n": "MM-09 Minotaur",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Mowery Electronics",
+"n": "Purity Drive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Pedal Monsters",
+"n": "Klone",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "PCE-FX",
+"n": "Aluminum Falcon",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Rimrock Effects",
+"n": "Mythical Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "RR Amplifiers",
+"n": "Fat Drive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "SoulSonicFX",
+"n": "Illuminated Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Soundwave Design",
+"n": "Horseman",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Stigtronics",
+"n": "Tone Vitamin",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "The Sound Of Justice FX",
+"n": "Chasing After Myths and Fairytales",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Tone City",
+"n": "Bad Horse",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Velvet Pedals",
+"n": "Minotaur",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Tumnus Deluxe",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Wampler",
+"n": "Tumnus Germanium",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Warm Audio",
+"n": "WA-CV Centavo",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Way Huge",
+"n": "Deep State Overdrive",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "Yellowcake",
+"n": "Black Box",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/klon/centaur"
+],
+"jp": 0
+},
+{
+"m": "6 Degrees FX",
+"n": "Rodeo Drive",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "British Overdrive",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Chicago Stompworks",
+"n": "Blooze Maker",
+"t": "dis",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Chicago Stompworks",
+"n": "The Blue Fox",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "CMATMODS",
+"n": "Butah",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Elephant Stomp Boxes",
+"n": "The Blues",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "GeekMacDaddy",
+"n": "British Ball Breaker",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "General Guitar Gadgets",
+"n": "Blues Breaker Replica",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Mars Real Sound",
+"n": "Blues Breaker",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Mooer",
+"n": "Blues Crab",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Podals",
+"n": "Blooze Machine",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Wasatch Pedals",
+"n": "The Gravity Boost",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Wilson Effects",
+"n": "Black Tooth Grin",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Marshall",
+"n": "BB-2 Bluesbreaker II",
+"t": "od",
+"f": [
+"bb"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.effectsdatabase.com/model/marshall/bluesbreaker"
+],
+"jp": 0
+},
+{
+"m": "Basic Audio",
+"n": "Tri/Ram Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Big Tone Music Brewery",
+"n": "American Triangle Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "JAM Pedals",
+"n": "Red Muck Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "Mayonaise II",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Red Menace",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "VFE Pedals",
+"n": "Fiery Red Horse",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Basic Audio",
+"n": "Tri-Dirty Booster",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Iron Bell",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "RYRA",
+"n": "The Tri-Pi Muff",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "1971",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "Pink Flesh",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Tri-Muff",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Vick Audio",
+"n": "V1 Triangle Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Tri Pie '70",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Black Arts Toneworks",
+"n": "Son of Pharaoh",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Maxon",
+"n": "Fuzz Elements Water FWA10",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 1
+},
+{
+"m": "Skreddy Pedals",
+"n": "P19",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Small Foot Caprid",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Animals Pedal",
+"n": "Rust Rod Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Basic Audio",
+"n": "Foxey Lady",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Buffalo FX",
+"n": "Rams Head NOS BC239C",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "Pig Mine",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Amherst '76 Ram's Head",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Astoria '73 Ram's Head",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Violet Menace",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Vick Audio",
+"n": "73 Ram's Head",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "47/73 Classic Distortion",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Fredric Effects",
+"n": "ICBM 78",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Wren and Cuff",
+"n": "Eye See '78",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "Zero",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Pumpkin Pi",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "Colossus",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Civil Unrest",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Skreddy Pedals",
+"n": "Perestroika",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Civil War",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Vick Audio",
+"n": "1861",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Coda Effects",
+"n": "Dolmen",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Fredric Effects",
+"n": "Green Russian",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Blackout Effectors",
+"n": "Musket",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Mojo Hand FX",
+"n": "BMP-2",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Green Russian",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Blackout Effectors",
+"n": "Blunderbuss",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Foxpedal",
+"n": "Defector",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "SolidGoldFX",
+"n": "Germanium Imperial Fuzz",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Black Russian",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Stomp Under Foot",
+"n": "Demogorgon",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Maxon",
+"n": "Fuzz Elements Earth FEA10",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 1
+},
+{
+"m": "Stomp Under Foot",
+"n": "The Pi",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "",
+"u": [
+"https://guitarpedalx.com/news/gpx-blog/28-of-the-best-compact-big-muff-fuzz-pedals---all-7-key-varieties"
+],
+"jp": 0
+},
+{
+"m": "Albit",
+"n": "GWF-1",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "",
+"d": "ゲルマニウム・ダイオードのファズ。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Blackberry Jam",
+"n": "Lemongrass",
+"t": "od",
+"f": [
+"ts"
+],
+"y": "",
+"d": "TSを改造しブーストを足した。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Ex-Pro",
+"n": "D&B",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "",
+"d": "MOSFETのディストーション＋ブースター。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Flying Teapot",
+"n": "Fuzz",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Free Fall Diver",
+"n": "CSF",
+"t": "fuzz",
+"f": [
+"sf"
+],
+"y": "",
+"d": "Univox Super-Fuzz系のオクターブファズ。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "KarDiaN",
+"n": "C6H8O6 Vitamin C",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Katanasound",
+"n": "Furious Man",
+"t": "fuzz",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Leqtique",
+"n": "l’ 10/10",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "マーシャル系のディストーション。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Limetone Audio",
+"n": "Funther",
+"t": "od",
+"f": [
+"klon"
+],
+"y": "",
+"d": "Klonに近い透明系。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Minimichine",
+"n": "Tamayura",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "ベース用オーバードライブ。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Organic Sounds",
+"n": "The Tower",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Ram’s Head型のMuff。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Organic Sounds",
+"n": "Hercules",
+"t": "dis",
+"f": [
+"rat"
+],
+"y": "",
+"d": "ヴィンテージRATがモチーフ。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+},
+{
+"m": "Organic Sounds",
+"n": "Organic Drive Hydra",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "このブランド初のオリジナルOD。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+},
+{
+"m": "Organic Sounds",
+"n": "Organic Drive CHRONOS",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "Organic Driveシリーズ5作目。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+},
+{
+"m": "Ovaltone",
+"n": "34Xtreme",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "プレキシ系。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Roshi Pedals",
+"n": "Elf Fuzz Sustainer",
+"t": "fuzz",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Elk型のMuff。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Shigemori",
+"n": "Ruby Stone",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Shinos",
+"n": "Alice The Goon",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "",
+"d": "英国系の中〜高ゲイン。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Sobbat",
+"n": "ODB-1S Over Drive Breaker",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Tanabe.TV",
+"n": "Sunkudo",
+"t": "fuzz",
+"f": [
+"tb"
+],
+"y": "",
+"d": "Buzzaround型のゲルマニウム・ファズ。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands",
+"https://en.wikipedia.org/wiki/Tone_Bender"
+],
+"jp": 1
+},
+{
+"m": "Tanabe.TV",
+"n": "Zenkudo",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "Dumble系の一台。",
+"u": [
+"https://guitarpedalx.com/news/in-honour-of-howard-alexander-dumbles-legacy---18-of-the-best-dumble-ods-style-compact-overdrive-pedals"
+],
+"jp": 1
+},
+{
+"m": "TDC-You",
+"n": "007 Creamy Drive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Umbrella Company",
+"n": "Hitchhike Drive",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "ツイード系。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "Weed",
+"n": "UGEEE",
+"t": "dis",
+"f": [
+"other"
+],
+"y": "",
+"d": "",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "ZenZero Electronics",
+"n": "FuzU",
+"t": "dis",
+"f": [
+"muff"
+],
+"y": "",
+"d": "Muffに着想を得た高ゲイン。",
+"u": [
+"https://www.guitarpedalx.com/news/news/an-a-z-of-less-well-known-japanese-boutique-pedal-brands"
+],
+"jp": 1
+},
+{
+"m": "SOUND FROG",
+"n": "Mermaid",
+"t": "od",
+"f": [
+"other"
+],
+"y": "",
+"d": "ローゲインのオーバードライブ。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+},
+{
+"m": "SOUND FROG",
+"n": "Sonicvein",
+"t": "dis",
+"f": [
+"marshall"
+],
+"y": "",
+"d": "80〜90年代マーシャル風。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+},
+{
+"m": "AKG Sound Design",
+"n": "TSpecial",
+"t": "od",
+"f": [
+"dumble"
+],
+"y": "",
+"d": "Overdrive Specialの歪みチャンネルが着想。",
+"u": [
+"https://www.shimamura.co.jp/update/?p=39565"
+],
+"jp": 1
+}
+]
+}
