@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>歪みペダルガチャ</title>
+<style>body{margin:0;height:100vh;display:grid;place-items:center;background:#121010;color:#f3ece4;font:16px sans-serif;text-align:center}a{color:#ff7a1a}</style>
+</head>
+<body>
+<p id="m">歪みペダルを取り出しています…</p>
+<script>
+const P=[['Ibanez','TS808 Tube Screamer'],['Ibanez','TS9 Tube Screamer'],['Ibanez','TS Mini'],['Maxon','OD808'],['Maxon','OD-9'],['Klon','Centaur'],['J. Rockett Audio Designs','Archer'],['Electro-Harmonix','Soul Food'],['Wampler','Tumnus'],['BOSS','OD-1 OverDrive'],['BOSS','SD-1 Super OverDrive'],['BOSS','BD-2 Blues Driver'],['BOSS','OD-3 OverDrive'],['BOSS','BD-2W Blues Driver'],['Fulltone','OCD'],['Fulltone','Full-Drive 2'],['Marshall','Bluesbreaker'],['JHS Pedals','Morning Glory'],['JHS Pedals','The Bonsai'],['Analogman','King of Tone'],['MXR','Duke of Tone'],['Paul Cochrane','Timmy'],['MXR','Timmy Overdrive'],['Hermida Audio','Zendrive'],['Nobels','ODR-1'],['Mad Professor','Sweet Honey Overdrive'],['Xotic','BB Preamp'],['Xotic','SL Drive'],['Xotic','AC Booster'],['Vemuram','Jan Ray'],['Strymon','Riverside'],['EarthQuaker Devices','Plumes'],['Way Huge','Green Rhino'],['Electro-Harmonix','East River Drive'],['DOD','Overdrive Preamp 250'],['Mesa/Boogie','Flux-Drive'],['Catalinbread','Dirty Little Secret'],['Friedman','BE-OD'],['Horizon Devices','Precision Drive'],['DigiTech','Bad Monkey'],['BOSS','DS-1 Distortion'],['BOSS','DS-2 Turbo Distortion'],['BOSS','MT-2 Metal Zone'],['BOSS','HM-2 Heavy Metal'],['BOSS','DS-1X Distortion'],['BOSS','ST-2 Power Stack'],['ProCo','RAT 2'],['MXR','Distortion+'],['MXR','M75 Super Badass Distortion'],['Marshall','Guv\'nor'],['Marshall','ShredMaster'],['Marshall','DriveMaster'],['Suhr','Riot'],['Wampler','Pinnacle'],['Electro-Harmonix','Metal Muff'],['DOD','Grunge FX69'],['Mesa/Boogie','Throttle Box'],['Revv','G3'],['Maxon','SD9 Sonic Distortion'],['EarthQuaker Devices','Acapulco Gold'],['Walrus Audio','Iron Horse'],['JHS Pedals','Angry Charlie'],['DigiTech','Death Metal'],['Mooer','Black Secret'],['Dunlop','Fuzz Face'],['Electro-Harmonix','Big Muff Pi'],['Electro-Harmonix','Ram\'s Head Big Muff Pi'],['Electro-Harmonix','Green Russian Big Muff'],['Electro-Harmonix','Big Muff Pi Op-Amp'],['Maestro','FZ-1 Fuzz-Tone'],['Sola Sound','Tone Bender MkII'],['ZVEX','Fuzz Factory'],['Fulltone','\'69'],['Univox','Super-Fuzz'],['Roger Mayer','Octavia'],['Fulltone','Octafuzz'],['MXR','Blue Box'],['Death By Audio','Fuzz War'],['EarthQuaker Devices','Hoof'],['Way Huge','Swollen Pickle'],['Mosrite','Fuzzrite'],['Interfax','Harmonic Percolator'],['Black Arts Toneworks','Pharaoh'],['Analogman','Sun Face'],['JHS Pedals','Muffuletta'],['BOSS','FZ-2 Hyper Fuzz'],['Xotic','EP Booster'],['Xotic','RC Booster'],['MXR','Micro Amp'],['Electro-Harmonix','LPB-1'],['TC Electronic','Spark Booster'],['Keeley','Katana'],['Fulltone','Fat Boost'],['Dallas','Rangemaster Treble Booster'],['Analogman','Beano Boost']];
+const SITE={'Ibanez':'ibanez.com','Maxon':'maxonfx.com','Electro-Harmonix':'ehx.com','Wampler':'wamplerpedals.com','BOSS':'boss.info','Marshall':'marshall.com','JHS Pedals':'jhspedals.info','Analogman':'analogman.com','MXR':'jimdunlop.com','Dunlop':'jimdunlop.com','Way Huge':'jimdunlop.com','Xotic':'xotic.us','Strymon':'strymon.net','EarthQuaker Devices':'earthquakerdevices.com','Mesa/Boogie':'mesaboogie.com','Catalinbread':'catalinbread.com','Friedman':'friedmanamplification.com','Horizon Devices':'horizondevices.com','DigiTech':'digitech.com','ProCo':'procosound.com','Suhr':'suhr.com','Revv':'revvamplification.com','Walrus Audio':'walrusaudio.com','Mooer':'mooeraudio.com','ZVEX':'zvex.com','TC Electronic':'tcelectronic.com','Keeley':'robertkeeley.com','J. Rockett Audio Designs':'rockettpedals.com','Roger Mayer':'rogermayer.co.uk'};
+const p=P[Math.floor(Math.random()*P.length)];
+const d=SITE[p[0]];
+const q=d?'\\ site:'+d+' '+p[1]:'\\ '+p[0]+' '+p[1]+' pedal';
+const u='https://duckduckgo.com/?q='+encodeURIComponent(q);
+document.getElementById('m').innerHTML='';
+const a=document.createElement('a');a.href=u;a.textContent=p[0]+' '+p[1]+' を開く';
+document.getElementById('m').append(a);
+location.replace(u);
+</script>
+</body>
+</html>
